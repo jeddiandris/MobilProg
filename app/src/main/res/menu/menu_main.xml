@@ -1,0 +1,41 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:context="hu.android.foci.MainActivity"
+    tools:ignore="AlwaysShowAction">
+
+    <item
+        android:id="@+id/action_stats"
+        android:icon="@drawable/ic_stats"
+        android:title="@string/action_stats"
+        app:showAsAction="always" />
+
+    <item
+        android:id="@+id/action_sort"
+        android:icon="@drawable/ic_sort"
+        android:title="@string/action_sort"
+        app:showAsAction="always">
+        <menu>
+            <group android:checkableBehavior="single">
+                <item
+                    android:id="@+id/action_sort_date"
+                    android:title="@string/action_sort_date" />
+                <item
+                    android:id="@+id/action_sort_name"
+                    android:title="@string/action_sort_name" />
+            </group>
+        </menu>
+    </item>
+
+    <item
+        android:id="@+id/action_only_not_watched"
+        android:icon="@drawable/ic_show_all"
+        android:title="@string/action_only_not_watched"
+        app:showAsAction="always" />
+
+    <item
+        android:id="@+id/action_delete_all"
+        android:icon="@drawable/ic_delete_all"
+        android:title="@string/action_delete_all"
+        app:showAsAction="always" />
+</menu>

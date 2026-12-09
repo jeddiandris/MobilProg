@@ -1,0 +1,56 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="app_name">Foci Meccsnaptár</string>
+    <string name="title_details">Meccs adatai</string>
+    <string name="title_stats">Statisztika</string>
+    <string name="header_image">Focistadion fejléckép</string>
+
+    <string name="prompt_title">Új meccs</string>
+    <string name="prompt_text">Ide kattintva adhatsz hozzá új mérkőzést</string>
+
+    <string name="stadium_date">%1$s • %2$s</string>
+    <string name="winner_text">Győztes: %1$s</string>
+    <string name="no_winner_yet">Még nem volt meg</string>
+    <string name="watched">Megnéztem</string>
+    <string name="edit">Szerkeszt</string>
+    <string name="delete">Töröl</string>
+
+    <string name="dialog_new_match">Új meccs</string>
+    <string name="dialog_edit_match">Meccs szerkesztése</string>
+    <string name="hint_name">Mérkőzés (pl. Fradi - Újpest)</string>
+    <string name="hint_stadium">Stadion / bajnokság</string>
+    <string name="hint_date">Dátum</string>
+    <string name="hint_winner">Győztes csapat (ha már megvolt)</string>
+    <string name="error_empty">Ez a mező nem lehet üres</string>
+    <string name="ok">OK</string>
+    <string name="cancel">Mégse</string>
+
+    <string name="action_stats">Statisztika</string>
+    <string name="action_sort">Rendezés</string>
+    <string name="filter_on">Csak a meg nem nézett meccsek</string>
+    <string name="filter_off">Minden meccs látszik</string>
+    <string name="action_sort_date">Rendezés dátum szerint</string>
+    <string name="action_sort_name">Rendezés név szerint</string>
+    <string name="action_only_not_watched">Csak a meg nem nézettek</string>
+    <string name="action_delete_all">Összes törlése</string>
+
+    <string name="delete_all_title">Összes törlése</string>
+    <string name="delete_all_question">Biztosan törlöd az összes mérkőzést?</string>
+    <string name="yes">Igen</string>
+    <string name="no">Nem</string>
+
+    <string name="match_deleted">%1$s törölve</string>
+    <string name="undo">Visszavonás</string>
+
+    <string name="countdown_today">Ma van a meccs!</string>
+    <string name="countdown_future" tools:ignore="PluralsCandidate">Még %1$d nap a meccsig</string>
+    <string name="countdown_past" tools:ignore="PluralsCandidate">A meccs %1$d napja volt</string>
+    <string name="label_stadium">Stadion / bajnokság</string>
+    <string name="label_date">Dátum</string>
+    <string name="label_winner">Győztes csapat</string>
+    <string name="label_watched">Megnéztem</string>
+
+    <string name="chart_label">Győzelmek</string>
+    <string name="chart_center">Győzelmek
+csapatonként</string>
+    <string name="no_stats">Még nincs olyan meccs, aminek van győztese.</string>
+</resources>
